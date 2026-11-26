@@ -43,4 +43,4 @@ This project analyzes airline passenger satisfaction using Microsoft Excel. The 
 - cleaned_dataset.xlsx
 - Airline_Dashboard.png.png
 ## Conclusion
-This project helps identify passenger satisfaction patterns and service improvement opportunities through Excel-based data analysis and visualization.
+This project helps identify passenger satisfaction patterns and service improvement opportunities through Excel-based data analysis and visualization..
